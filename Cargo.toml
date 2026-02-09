@@ -57,4 +57,4 @@ sha2 = "0.10"
 config = "0.15"
 
 # Testing
-proptest = "1.4"
+proptest = "1.10"
